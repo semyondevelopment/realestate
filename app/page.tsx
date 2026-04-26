@@ -14,13 +14,14 @@ export default async function HomePage() {
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-accent/10 via-soft to-soft" />
         <div className="container-page py-20 md:py-28">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="chip bg-accent/10 text-accent-dark">No agents · No commissions</span>
+            <span className="chip bg-accent/10 text-accent-dark">No agents · No commissions · Be your own agent</span>
             <h1 className="mt-5 font-display text-4xl md:text-6xl font-semibold tracking-tight">
-              List your home for <span className="text-accent">$50</span>.<br />Sell direct.
+              Sell your own home.<br />Keep the <span className="text-accent">commission</span>.
             </h1>
             <p className="mt-5 text-lg text-ink/70">
-              The marketplace where homeowners reach buyers and renters directly.
-              One flat fee. No middlemen. No commission on the sale.
+              List from <span className="font-semibold text-ink">$399/month</span>. We give you the platform,
+              the playbook, and the pros — photographer, solicitor, stylist — at fair flat rates.
+              You keep up to <span className="font-semibold text-ink">$22,400</span> on a typical sale.
             </p>
             <div className="mt-8 flex justify-center gap-3">
               <Link href="/list-your-property" className="btn-primary">
@@ -38,9 +39,9 @@ export default async function HomePage() {
       {/* Value props */}
       <section className="container-page py-16 grid md:grid-cols-3 gap-6">
         {[
-          { icon: ShieldCheck, title: "$50 flat fee", body: "Pay once, list until sold. No 2.5% commission. Keep what's yours." },
-          { icon: MapIcon, title: "Map-first search", body: "Buyers find you on a beautiful interactive map — same UX as the big portals." },
-          { icon: Sparkles, title: "Optional boosts", body: "Feature your listing, refresh to the top, or unlock premium photos." },
+          { icon: ShieldCheck, title: "$399 flat monthly fee", body: "No 2.5% commission. Cancel any time. On a $900k sale that's $22k+ back in your pocket." },
+          { icon: MapIcon, title: "Be your own agent", body: "Step-by-step video course shows you how to price, market, negotiate, and close — like a pro." },
+          { icon: Sparkles, title: "Hire pros à la carte", body: "Photographers, solicitors, stylists, valuers — fixed-price, vetted, on-demand." },
         ].map(({ icon: Icon, title, body }) => (
           <div key={title} className="card p-6">
             <div className="grid h-10 w-10 place-items-center rounded-xl bg-accent/10 text-accent-dark">
@@ -75,9 +76,9 @@ export default async function HomePage() {
             <h2 className="font-display text-3xl font-semibold">How it works</h2>
             <ol className="mt-6 space-y-4">
               {[
-                ["Create your listing", "Add photos, price, and details in under 10 minutes."],
-                ["Pay the $50 listing fee", "One-time, secure payment via Stripe. Listing goes live instantly."],
-                ["Talk to buyers directly", "Receive enquiries straight to your inbox. No agents in the middle."],
+                ["Take the masterclass", "60-minute video course on pricing, marketing, open homes, and negotiation."],
+                ["Build your listing — and hire pros", "Photographer, solicitor, stylist, valuer — book at fixed rates from inside the wizard."],
+                ["Go live for $399/month", "Subscription stays active until you sell or cancel. Buyers contact you directly."],
               ].map(([t, b], i) => (
                 <li key={t} className="flex gap-4">
                   <div className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-accent text-white text-sm font-semibold">{i + 1}</div>
@@ -97,7 +98,7 @@ export default async function HomePage() {
               *Based on a $900,000 sale at 2.5% commission, excluding marketing fees.
             </p>
             <ul className="mt-6 space-y-2 text-sm">
-              {["No commission on sale", "No marketing add-ons", "Cancel anytime", "Listing stays up until sold"].map((f) => (
+              {["No commission on sale", "Cancel anytime", "Tutorial course included", "Pros you can hire à la carte"].map((f) => (
                 <li key={f} className="flex items-center gap-2"><Check className="h-4 w-4 text-accent-dark" /> {f}</li>
               ))}
             </ul>

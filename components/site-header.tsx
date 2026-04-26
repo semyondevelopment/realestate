@@ -16,6 +16,8 @@ export function SiteHeader() {
           <Link href="/search" className="text-ink/70 hover:text-ink">Buy</Link>
           <Link href="/search?type=rent" className="text-ink/70 hover:text-ink">Rent</Link>
           <Link href="/list-your-property" className="text-ink/70 hover:text-ink">Sell</Link>
+          <Link href="/learn" className="text-ink/70 hover:text-ink">Learn</Link>
+          <Link href="/hire" className="text-ink/70 hover:text-ink">Hire a pro</Link>
           <Link href="/pricing" className="text-ink/70 hover:text-ink">Pricing</Link>
         </nav>
         <div className="flex items-center gap-3">

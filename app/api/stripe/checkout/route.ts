@@ -12,8 +12,9 @@ export async function POST(req: Request) {
   if (!price) return NextResponse.json({ error: "invalid type" }, { status: 400 });
 
   const base = process.env.NEXT_PUBLIC_APP_URL || new URL(req.url).origin;
+  const isRecurring = "recurring" in price && price.recurring;
   const session = await stripe.checkout.sessions.create({
-    mode: body.type === "subscription" ? "subscription" : "payment",
+    mode: isRecurring ? "subscription" : "payment",
     payment_method_types: ["card"],
     line_items: [
       price.priceId
@@ -24,7 +25,7 @@ export async function POST(req: Request) {
               currency: "aud",
               unit_amount: price.amount,
               product_data: { name: price.label },
-              ...(body.type === "subscription" ? { recurring: { interval: "month" } } : {}),
+              ...(isRecurring ? { recurring: { interval: "month" } } : {}),
             },
           },
     ],
