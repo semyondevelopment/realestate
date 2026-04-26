@@ -111,7 +111,7 @@ export function Wizard() {
           </button>
         ) : (
           <button onClick={submit} disabled={submitting} className="btn-primary">
-            {submitting ? <Loader2 className="h-4 w-4 animate-spin" /> : <>Pay $50 & publish <ArrowRight className="h-4 w-4" /></>}
+            {submitting ? <Loader2 className="h-4 w-4 animate-spin" /> : <>Start subscription · $399/mo <ArrowRight className="h-4 w-4" /></>}
           </button>
         )}
       </div>
@@ -320,14 +320,27 @@ function PayStep({ form }: { form: Form }) {
       <div className="mt-5 card p-6">
         <div className="flex items-baseline justify-between">
           <div>
-            <div className="font-medium">Listing fee</div>
-            <div className="text-xs text-ink/50">One-time. Listing stays up until sold.</div>
+            <div className="font-medium">Standard listing</div>
+            <div className="text-xs text-ink/50">Cancel anytime. Includes the full Be-Your-Own-Agent course and template pack.</div>
           </div>
-          <div className="font-display text-2xl font-semibold">$50</div>
+          <div className="text-right">
+            <div className="font-display text-2xl font-semibold">$399</div>
+            <div className="text-xs text-ink/50">per month</div>
+          </div>
         </div>
+        <ul className="mt-4 space-y-1.5 text-sm text-ink/70">
+          <li>• Listing stays live until you cancel</li>
+          <li>• Direct buyer enquiries to your inbox</li>
+          <li>• 9-lesson video masterclass + downloadable templates</li>
+          <li>• Marketplace access to vetted photographers, solicitors &amp; stylists</li>
+        </ul>
         <div className="mt-4 text-xs text-ink/50">
-          Secure payment via Stripe. Listing publishes instantly on success.
+          Secure payment via Stripe. Listing publishes the moment your subscription starts.
         </div>
+      </div>
+      <div className="mt-3 text-xs text-ink/60 text-center">
+        Want more reach? Upgrade to <span className="font-medium text-ink">Premium ($799/mo)</span> or
+        <span className="font-medium text-ink"> Concierge ($1,999/mo)</span> from your dashboard after publishing.
       </div>
     </div>
   );

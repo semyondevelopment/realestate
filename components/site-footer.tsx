@@ -13,6 +13,8 @@ export function SiteFooter() {
           <ul className="space-y-1.5 text-ink/60">
             <li><Link href="/search">Browse properties</Link></li>
             <li><Link href="/list-your-property">List property</Link></li>
+            <li><Link href="/learn">Be Your Own Agent course</Link></li>
+            <li><Link href="/hire">Hire a pro</Link></li>
             <li><Link href="/pricing">Pricing</Link></li>
           </ul>
         </div>
